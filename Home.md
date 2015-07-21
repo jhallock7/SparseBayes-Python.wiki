@@ -8,5 +8,6 @@ The python translation is a beta-version. Only the demo commands have been teste
 
 This initial goal of getting the output of the demo's to be identical the those of the original MATLAB program currently are still short in 2 main ways:
 
-1. The randomly generated data is different, even though the generators in both numpy and MATLAB use 
-1. The
+1. The 3D plotting functionality is not working. For example, when running `SparseBayesDemo(‘Gaussian’, 2)` or `SparseBayesDemo(‘Bernoulli’, 2)`, only 3 of the 6 plots are produced. Specifically, the three graphs that would have been 3-dimensional are absent. Attempts to include them resulted in errors in the matplotlib libraries.
+
+2. The randomly generated data is different. Numpy uses the Mersenne Twister pseudo-random number generator, while the MATLAB program uses the discouraged MATLAB v4 generator. However, even when the code is updated to use the recommended Mersenne Twister, the results still don't match. [Note that if you import the MATLAB generated data into the Python-translated version, the results are the same.]
