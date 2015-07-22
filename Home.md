@@ -1,6 +1,6 @@
 Welcome to the SparseBayes-Python wiki!
 
-The program found here is a translation of Mike Tipping’s SparseBayes MATLAB program into Python. The primary purpose of the program is to implement relevance vector machines (RVMs), a “more Bayesian” alternative to support vector machines. The original MATLAB program, along with more information about the it, can be found on Mike Tipping’s website: http://www.miketipping.com/.
+The program found here is a translation of Mike Tipping’s SparseBayes MATLAB program into Python. The primary purpose of the program is to implement relevance vector machines (RVMs), a “more Bayesian” alternative to support vector machines. The original MATLAB program, along with more information about it, can be found on Mike Tipping’s website: http://www.miketipping.com/.
 
 The Python-translated program here requires numpy and matplotlib to run, and was translated using Python 2.7.6, Numpy 1.8.0, and matplotlib 1.4.3.
 
