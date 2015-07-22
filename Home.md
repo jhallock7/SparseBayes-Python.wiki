@@ -4,7 +4,7 @@ The program found here is a translation of Mike Tipping’s SparseBayes MATLAB p
 
 The Python-translated program here requires numpy and matplotlib to run, and was translated using Python 2.7.6, Numpy 1.8.0, and matplotlib 1.4.3.
 
-This python translation is a beta-version. Only the demo commands have been tested, which are found on page 5 of SB_2 Manual. For example, running `SparseBayesDemo(‘Gaussian’, 1)` gives a standard demonstration of regression in 1 dimension.
+This python translation is a beta-version. Only the demo commands have been tested, which are found on page 5 of SB_2 Manual. For example, running `SparseBayesDemo(‘Gaussian’, 1)` gives a standard demonstration of regression in 1 dimension. See the 'SparseBayesDemo Numerical and Graphical Outputs' page to see examples.
 
 The initial goal of getting the output of the demo's to be identical the those of the original MATLAB program currently are still short in 2 main ways:
 
