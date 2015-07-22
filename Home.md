@@ -1,12 +1,12 @@
 Welcome to the SparseBayes-Python wiki!
 
-The progam found here is a translation of Mike Tipping’s SparseBayes MATLAB program into Python. The primary purpose of the program is to implement relevance vector machines (RVMs), a “more Bayesian” alternative to support vector machines. More information about the program can be found on Mike Tipping’s website: http://www.miketipping.com/.
+The program found here is a translation of Mike Tipping’s SparseBayes MATLAB program into Python. The primary purpose of the program is to implement relevance vector machines (RVMs), a “more Bayesian” alternative to support vector machines. The original MATLAB program, along with more information about the it, can be found on Mike Tipping’s website: http://www.miketipping.com/.
 
-The program requires numpy and matplotlib to run, and was translated using Python 2.7.6, Numpy 1.8.0, and matplotlib 1.4.3.
+The Python-translated program here requires numpy and matplotlib to run, and was translated using Python 2.7.6, Numpy 1.8.0, and matplotlib 1.4.3.
 
-The python translation is a beta-version. Only the demo commands have been tested, which are found on page 5 of SB_2 Manual. For example, running `SparseBayesDemo(‘Gaussian’, 1)` gives a standard demonstration of regression in 1 dimension.
+This python translation is a beta-version. Only the demo commands have been tested, which are found on page 5 of SB_2 Manual. For example, running `SparseBayesDemo(‘Gaussian’, 1)` gives a standard demonstration of regression in 1 dimension.
 
-This initial goal of getting the output of the demo's to be identical the those of the original MATLAB program currently are still short in 2 main ways:
+The initial goal of getting the output of the demo's to be identical the those of the original MATLAB program currently are still short in 2 main ways:
 
 1. The 3D plotting functionality is not working. For example, when running `SparseBayesDemo(‘Gaussian’, 2)` or `SparseBayesDemo(‘Bernoulli’, 2)`, only 3 of the 6 plots are produced. Specifically, the three graphs that would have been 3-dimensional are absent. Attempts to include them resulted in errors in the matplotlib libraries.
 
