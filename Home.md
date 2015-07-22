@@ -6,7 +6,7 @@ The Python-translated program here requires numpy and matplotlib to run, and was
 
 This python translation is a beta-version. Only the demo commands have been tested, which are found on page 5 of SB_2 Manual. For example, running `SparseBayesDemo(‘Gaussian’, 1)` gives a standard demonstration of regression in 1 dimension. See the 'SparseBayesDemo Numerical and Graphical Outputs' page to see examples.
 
-The initial goal of getting the output of the demo's to be identical the those of the original MATLAB program currently are still short in 2 main ways:
+The initial goal of getting the outputs of the demo to be identical the those of the original MATLAB program currently are still short in 2 main ways:
 
 1. The 3D plotting functionality is not working. For example, when running `SparseBayesDemo(‘Gaussian’, 2)` or `SparseBayesDemo(‘Bernoulli’, 2)`, only 3 of the 6 plots are produced. Specifically, the three graphs that would have been 3-dimensional are absent. Attempts to include them resulted in errors in the matplotlib libraries.
 
